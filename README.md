@@ -13,7 +13,7 @@
 </p>
 
 ```
-> boot --perfil Bryan-guti
+> boot perfil Bryan-guti
 > cargando: 3D · diseño · código ... OK
 ```
 
