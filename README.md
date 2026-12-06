@@ -6,6 +6,8 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Bryan-guti&label=Visitas&color=2575fc&style=for-the-badge" alt="Visitas al perfil" />
+  <img src="https://img.shields.io/github/followers/Bryan-guti?style=for-the-badge&color=2575fc&label=Seguidores" alt="Seguidores" />
+  <img src="https://img.shields.io/github/last-commit/Bryan-guti/Bryan-guti?style=for-the-badge&color=2575fc&label=%C3%9Altimo%20cambio" alt="Último cambio" />
 </p>
 
 Me gusta mezclar ciencia, diseño y código: sobre todo crear cosas que se muevan en el navegador.
@@ -15,11 +17,6 @@ Me gusta mezclar ciencia, diseño y código: sobre todo crear cosas que se mueva
 - 📫 Contacto: bryanandfree@gmail.com
 
 ## Mis números
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Bryan-guti&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&locale=es" alt="Estadísticas de GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bryan-guti&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Bryan-guti&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones" />
