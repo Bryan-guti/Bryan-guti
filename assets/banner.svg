@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Bryan Gutierrez - perfil cyberpunk">
+  <title>Bryan Gutierrez - Perfil Cyberpunk</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070A"/>
+      <stop offset="0.55" stop-color="#061310"/>
+      <stop offset="1" stop-color="#0B0410"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.45" r="0.62">
+      <stop offset="0" stop-color="#00F0FF" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#00F0FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#00F0FF" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FCEE0A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FCEE0A" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FCEE0A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FCEE0A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FCEE0A" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#FCEE0A" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="scan" width="3" height="3" patternUnits="userSpaceOnUse">
+      <rect width="3" height="1" fill="#FFFFFF" opacity="0.035"/>
+    </pattern>
+    <filter id="neon" x="-20%" y="-45%" width="140%" height="190%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#halo)"/>
+
+  <g fill="#04120F" stroke="#0B2A22" stroke-width="1">
+    <rect x="0" y="170" width="70" height="70"/>
+    <rect x="60" y="140" width="46" height="100"/>
+    <rect x="110" y="185" width="90" height="55"/>
+    <rect x="190" y="125" width="58" height="115"/>
+    <rect x="240" y="160" width="40" height="80"/>
+    <rect x="300" y="100" width="70" height="140"/>
+    <rect x="360" y="150" width="52" height="90"/>
+    <rect x="430" y="180" width="80" height="60"/>
+    <rect x="520" y="190" width="60" height="50"/>
+    <rect x="700" y="185" width="66" height="55"/>
+    <rect x="770" y="140" width="54" height="100"/>
+    <rect x="830" y="110" width="64" height="130"/>
+    <rect x="890" y="165" width="48" height="75"/>
+    <rect x="950" y="130" width="76" height="110"/>
+    <rect x="1020" y="175" width="44" height="65"/>
+    <rect x="1070" y="150" width="60" height="90"/>
+    <rect x="1130" y="190" width="70" height="50"/>
+  </g>
+
+  <g fill="#FCEE0A" opacity="0.45">
+    <animate attributeName="opacity" values="0.45;0.18;0.45" dur="6s" repeatCount="indefinite"/>
+    <rect x="12" y="182" width="4" height="6"/><rect x="26" y="182" width="4" height="6"/>
+    <rect x="12" y="196" width="4" height="6"/><rect x="44" y="182" width="4" height="6"/>
+    <rect x="78" y="152" width="4" height="6"/><rect x="78" y="168" width="4" height="6"/>
+    <rect x="92" y="152" width="4" height="6"/><rect x="122" y="196" width="4" height="6"/>
+    <rect x="140" y="196" width="4" height="6"/><rect x="158" y="196" width="4" height="6"/>
+    <rect x="200" y="138" width="4" height="6"/><rect x="214" y="152" width="4" height="6"/>
+    <rect x="252" y="172" width="4" height="6"/><rect x="318" y="112" width="4" height="6"/>
+    <rect x="332" y="126" width="4" height="6"/><rect x="346" y="140" width="4" height="6"/>
+    <rect x="374" y="160" width="4" height="6"/><rect x="444" y="190" width="4" height="6"/>
+    <rect x="462" y="190" width="4" height="6"/><rect x="786" y="152" width="4" height="6"/>
+    <rect x="846" y="122" width="4" height="6"/><rect x="874" y="136" width="4" height="6"/>
+    <rect x="906" y="176" width="4" height="6"/><rect x="968" y="142" width="4" height="6"/>
+    <rect x="1032" y="186" width="4" height="6"/><rect x="1084" y="162" width="4" height="6"/>
+    <rect x="1142" y="200" width="4" height="6"/>
+  </g>
+  <g fill="#00F0FF" opacity="0.5">
+    <animate attributeName="opacity" values="0.5;0.15;0.5" dur="7.5s" repeatCount="indefinite"/>
+    <rect x="58" y="196" width="4" height="6"/><rect x="228" y="166" width="4" height="6"/>
+    <rect x="332" y="112" width="4" height="6"/><rect x="480" y="190" width="4" height="6"/>
+    <rect x="814" y="166" width="4" height="6"/><rect x="996" y="156" width="4" height="6"/>
+    <rect x="1098" y="162" width="4" height="6"/>
+  </g>
+
+  <g stroke="url(#gridFade)" stroke-width="1.2">
+    <line x1="600" y1="240" x2="-450" y2="320"/>
+    <line x1="600" y1="240" x2="-300" y2="320"/>
+    <line x1="600" y1="240" x2="-150" y2="320"/>
+    <line x1="600" y1="240" x2="0" y2="320"/>
+    <line x1="600" y1="240" x2="150" y2="320"/>
+    <line x1="600" y1="240" x2="300" y2="320"/>
+    <line x1="600" y1="240" x2="450" y2="320"/>
+    <line x1="600" y1="240" x2="600" y2="320"/>
+    <line x1="600" y1="240" x2="750" y2="320"/>
+    <line x1="600" y1="240" x2="900" y2="320"/>
+    <line x1="600" y1="240" x2="1050" y2="320"/>
+    <line x1="600" y1="240" x2="1200" y2="320"/>
+    <line x1="600" y1="240" x2="1350" y2="320"/>
+    <line x1="600" y1="240" x2="1500" y2="320"/>
+    <line x1="600" y1="240" x2="1650" y2="320"/>
+    <line x1="0" y1="250" x2="1200" y2="250"/>
+    <line x1="0" y1="262" x2="1200" y2="262"/>
+    <line x1="0" y1="276" x2="1200" y2="276"/>
+    <line x1="0" y1="294" x2="1200" y2="294"/>
+  </g>
+  <rect x="0" y="237" width="1200" height="2" fill="url(#horizon)">
+    <animate attributeName="opacity" values="0.8;0.35;0.8" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="600" y="174" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="86" letter-spacing="2" fill="#FF003C" opacity="0.5">BRYAN GUTIÉRREZ
+    <animateTransform attributeName="transform" type="translate" values="-5 2; -9 1; -3 3; -5 2" dur="5s" repeatCount="indefinite"/>
+  </text>
+  <text x="600" y="174" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="86" letter-spacing="2" fill="#00F0FF" opacity="0.55">BRYAN GUTIÉRREZ
+    <animateTransform attributeName="transform" type="translate" values="5 -2; 8 -1; 3 -3; 5 -2" dur="6.5s" repeatCount="indefinite"/>
+  </text>
+  <text x="600" y="174" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="86" letter-spacing="2" fill="#FCEE0A" filter="url(#neon)">BRYAN GUTIÉRREZ
+    <animate attributeName="opacity" values="1;1;0.84;1;1;0.92;1" dur="7s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="600" y="212" text-anchor="middle" font-family="'Courier New', monospace" font-size="16" letter-spacing="4" fill="#00F0FF" opacity="0.92">DESARROLLADOR WEB · THREE.JS · HTML / CSS / JS</text>
+
+  <line x1="430" y1="230" x2="770" y2="230" stroke="#FCEE0A" stroke-width="2" stroke-dasharray="18 10" opacity="0.85">
+    <animate attributeName="stroke-dashoffset" values="0;-56" dur="1.6s" repeatCount="indefinite"/>
+  </line>
+  <rect x="784" y="214" width="9" height="16" fill="#FCEE0A" opacity="0.9">
+    <animate attributeName="opacity" values="0.9;0;0.9" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+
+  <g font-family="'Courier New', monospace" font-size="11" letter-spacing="2" fill="#00F0FF" opacity="0.7">
+    <circle cx="34" cy="30" r="3" fill="#FF003C">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="48" y="34">SYS.ONLINE</text>
+    <text x="1164" y="34" text-anchor="end">NET://BRYAN-GUTI</text>
+    <text x="48" y="292">EST.2026 // BUILT_WITH_CODE</text>
+    <text x="1164" y="292" text-anchor="end">STATUS: APRENDIENDO</text>
+  </g>
+
+  <g stroke="#FCEE0A" stroke-width="2" fill="none" opacity="0.45">
+    <path d="M24 58 V24 H58"/>
+    <path d="M1176 58 V24 H1142"/>
+    <path d="M24 262 V296 H58"/>
+    <path d="M1176 262 V296 H1142"/>
+  </g>
+
+  <rect width="1200" height="320" fill="url(#scan)"/>
+  <rect x="0" y="-90" width="1200" height="90" fill="url(#sweep)">
+    <animate attributeName="y" values="-90;400" dur="6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
