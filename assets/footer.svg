@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Fin del perfil">
+  <title>Fin del perfil</title>
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070A"/>
+      <stop offset="1" stop-color="#0B0410"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#00F0FF"/>
+      <stop offset="0.7" stop-color="#FCEE0A"/>
+      <stop offset="1" stop-color="#FCEE0A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="120" fill="url(#fbg)"/>
+  <rect x="0" y="0" width="1200" height="2" fill="url(#fline)"/>
+  <rect x="0" y="0" width="160" height="2" fill="#00F0FF" opacity="0.9">
+    <animate attributeName="x" values="-160;1200" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="600" y="56" text-anchor="middle" font-family="'Courier New', monospace" font-size="15" letter-spacing="6" fill="#FCEE0A">GRACIAS POR PASAR</text>
+  <text x="600" y="84" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" letter-spacing="3" fill="#00F0FF" opacity="0.7">BRYAN GUTIÉRREZ · EST. 2026</text>
+  <rect x="588" y="94" width="24" height="3" fill="#FF003C" opacity="0.9">
+    <animate attributeName="opacity" values="0.9;0.15;0.9" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+</svg>
