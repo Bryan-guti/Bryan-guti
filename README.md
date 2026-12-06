@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=FCEE0A&center=true&vCenter=true&width=640&height=48&lines=INICIANDO+SISTEMA...;ESTUDIANTE+DE+BACHILLERATO;3D+EN+LA+WEB+CON+THREE.JS;APRENDIENDO+JAVASCRIPT+TODOS+LOS+D%C3%8DAS" alt="Texto animado" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=FCEE0A&center=true&vCenter=true&width=760&height=48&lines=INICIANDO+SISTEMA...;ESTUDIANTE+DE+BACHILLERATO;3D+EN+LA+WEB+CON+THREE.JS;APRENDIENDO+JAVASCRIPT+TODOS+LOS+D%C3%8DAS" alt="Texto animado" />
 </p>
 
 <p align="center">
@@ -26,8 +26,7 @@ Estudiante de bachillerato. Me gusta mezclar ciencia, diseño y código: sobre t
 ## ⟩ NÚMEROS
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=Bryan-guti&background=0D0D0D&border=FCEE0A&stroke=FCEE0A&ring=FF003C&fire=00F0FF&currStreakNum=FCEE0A&sideNums=00F0FF&currStreakLabel=FCEE0A&sideLabels=00F0FF&dates=6B7280&locale=es" alt="Racha de contribuciones" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bryan-guti&layout=compact&langs_count=6&bg_color=0D0D0D&title_color=FCEE0A&text_color=00F0FF&border_color=FCEE0A" alt="Lenguajes más usados" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Bryan-guti&background=0D0D0D&border=FCEE0A&stroke=FCEE0A&ring=FF003C&fire=00F0FF&currStreakNum=FCEE0A&sideNums=00F0FF&currStreakLabel=FCEE0A&sideLabels=00F0FF&dates=6B7280&locale=es" alt="Racha de contribuciones" />
 </p>
 
 ## ⟩ ARSENAL
