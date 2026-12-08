@@ -23,12 +23,6 @@ Estudiante de bachillerato. Me gusta mezclar ciencia, diseño y código: sobre t
 ▸ **Aprendiendo:** JavaScript, CSS y HTML
 ▸ **Contacto:** bryanandfree@gmail.com
 
-## ⟩ NÚMEROS
-
-<p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=Bryan-guti&background=0D0D0D&border=FCEE0A&stroke=FCEE0A&ring=FF003C&fire=00F0FF&currStreakNum=FCEE0A&sideNums=00F0FF&currStreakLabel=FCEE0A&sideLabels=00F0FF&dates=6B7280&locale=es" alt="Racha de contribuciones" />
-</p>
-
 ## ⟩ ARSENAL
 
 <p align="center">
